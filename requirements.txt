@@ -1,0 +1,15 @@
+flask==3.0.3
+scikit-learn==1.9.0
+
+pandas==2.3.3
+
+numpy==2.3.3
+
+
+
+
+matplotlib==3.10.5
+
+seaborn==0.13.2
+joblib==1.4.2
+
